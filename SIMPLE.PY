@@ -1,0 +1,6 @@
+print("Welcome to CT")
+print("Welcome to Git-Hub")
+print("3rd CT girls?")
+print("Welcome ")
+print(" Git-Hub")
+print("3rd CT?")
